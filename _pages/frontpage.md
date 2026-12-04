@@ -211,23 +211,28 @@ E-mail: falcon.alex 'at' spes.uniud.it / [Google Scholar](https://scholar.google
   <li>
     <em>Lecturer</em>:
     <ul>
+      <li>lecturer for advanced course to engineers within the <a href="https://pai-edih.eu/">EDIH-PAI project</a> (2026), </li>
       <li>"PyGreen – PYthon tools for the GREEN transition" lecturer for winter school within the UnITAfrica project (2026), </li>
       <li>"Artificial intelligence and data mining methods in ecology" lecturer for PhD course at ITINERIS summer school (2025), </li>
     </ul>
   </li>
   <li><em>Invited speaker</em>:
     <ul>
+      <li>"Dati e IA per il supporto decisionale in agricoltura" (AI for Agriculture), seminar held the within the "Innovations in agriculture" course, Agricultural Sciences BSc, University of Udine (2026), </li>
       <li>"Riconoscimento di ingredienti e stima di macronutrienti da immagini bidimensionali di piatti: l’esperienza di Nutrition5k" (CV for Nutrition), along with Dr. Coluccia and Dr. Fiori, seminar at <a href="https://gioiadc.github.io/INDACO/">INDACO workshop</a> (2026), </li>
       <li>"Text-to-Metaverse Retrieval: A New Frontier in Search" at AI-DLDA summer school (2024), </li>
       <li>"Deep Learning for Multimedia understanding" at University of Udine (2023), </li>
-      <li>"Semantics for vision-and-language understanding" (PhD thesis) at University of Udine (2023),</li>
+      <li>"Semantics for vision-and-language understanding" (PhD thesis defence) at University of Udine (2023),</li>
       <li>"Data-driven approaches for the Remaining Useful Life Estimation problem" at University of Bolzano (2022), </li>
       <li>"Learning video retrieval models with relevance-aware online mining" at University of Bolzano (2022), </li>
       <li>"Data-driven approaches for the remaining useful life estimation problem" at FBK (2022).</li>
     </ul>
   </li>
-  <li><em>Co-Supervision</em>: 8 Bachelor and 13 Master students of<br/><i class="fa fa-desktop" aria-hidden="true"></i> "Computer Science" (BSc or MSc) Degree, <br/><i class="fa fa-database" aria-hidden="true"></i> "IoT, Big Data, and Machine Learning" BSc Degree (or the old "IoT, Big Data, and Web" curriculum), <br/><i class="fa fa-bug" aria-hidden="true"></i> "AI & Cybersecurity" MSc Degree <br/>at UniUD on topics related to Vision-and-Language, 3D Scenes Retrieval, AI for the Environment, and Predictive Maintenance.
+  <li><em>Co-Supervision</em>: 8 Bachelor and 13 Master students of<br/><i class="fa fa-desktop" aria-hidden="true"></i> "Computer Science" (BSc or MSc) Degree, <br/><i class="fa fa-database" aria-hidden="true"></i> "IoT, Big Data, and Machine Learning" BSc Degree (or the old "IoT, Big Data, and Web" curriculum), <br/><i class="fa fa-bug" aria-hidden="true"></i> "AI & Cybersecurity" MSc Degree (jointly held at UniUD and Klagenfurt University)<br/>at UniUD on topics related to Vision-and-Language, 3D Scenes Retrieval, AI for the Environment, and Predictive Maintenance.
     <ul>
+      <!-- <li>Cecchia Emanuele, MSc <i class="fa-solid fa-graduation-cap"> </i><i class="fa fa-desktop" aria-hidden="true"></i> <em>C.R.E.A.: Synthetic Data for 3D Food Reconstruction and Volume Estimation</em>. 2026. (research paper WIP)</li>
+      <li>Tovjanin Luka, MSc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-bug" aria-hidden="true"></i> <em>Deriving meaningful proxies for tree structural instability from 3D point clouds</em>. 2026. (research paper WIP)</li>
+      <li>Flego Nicola, MSc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-bug" aria-hidden="true"></i> <em>Evaluating LLM-Generated Documentation of C and C++ Functions: Design and Validation of a Suite of Metrics</em>. 2026.</li> --!>
       <li>Weijie Liu, BSc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-database" aria-hidden="true"></i> <em>Applicazione di tecniche di machine learning per predire l'attenzione degli utenti in ambienti virtuali tridimensionali</em>. 2026.</li>
       <li>Tufa Fabiano, MSc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-desktop" aria-hidden="true"></i> <em>Previsione del rischio di incidenti stradali con la fauna selvatica in Friuli Venezia Giulia tramite apprendimento automatico</em>. 2026.</li>
       <li>Brotto Cristian, MSc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-desktop" aria-hidden="true"></i> <em>Classificazione tassonomica di alberi in 3D</em>. 2026. (research paper WIP)</li>
@@ -238,7 +243,7 @@ E-mail: falcon.alex 'at' spes.uniud.it / [Google Scholar](https://scholar.google
       <li>Zampieri Pietro, Bsc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-desktop" aria-hidden="true"></i> <em>Stima della posa a sei gradi di libertà per veicoli a guida autonoma</em>. 2025. </li>
       <li>Dittaro Federico, Msc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-bug" aria-hidden="true"></i> <em>Artificial Intelligence for Precision Agriculture: Semantic Segmentation of Crop Fields Using Deep Learning</em>. 2025. </li>
       <li>Bazzana Lorenzo, Msc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-bug" aria-hidden="true"></i> <em>Enhancing Metaverse Retrieval Effectiveness through Hierarchical Room-Aware Representations</em>. 2025. <b>Just accepted (Nov '26) at ACM TOMM!</b></li>
-      <li>Fedrigo Mattia, Msc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-desktop" aria-hidden="true"></i> <em>Automating Vegetation Cover Estimation with Deep Learning: A Transfer Learning-Based Semantic Segmentation Approach</em>. 2025. (under review at Q1 journal)</li>
+      <li>Fedrigo Mattia, Msc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-desktop" aria-hidden="true"></i> <em>Automating Vegetation Cover Estimation with Deep Learning: A Transfer Learning-Based Semantic Segmentation Approach</em>. 2025. <b>Just accepted (Nov '26) at Smart Agri Tech!</b></li>
       <li>Lavarone Stefano, Msc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-desktop" aria-hidden="true"></i> <em>Design and Evaluation of a Multimodal Retrieval System on a Novel Dataset of Automatically Generated Virtual Museums</em>. 2025.</li>
       <li>Macrì Gianluca, MSc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-desktop" aria-hidden="true"></i> <em>IA per il retrieval di esibizioni d'arte multimediale per il Metaverso</em>. 2024. (published at <a href="https://doi.org/10.1145/3731715.3733358">ACM ICMR 2025</a>!)</li>
       <li>Gallegos Carvajal Ian Marco, MSc <i class="fa-solid fa-graduation-cap"></i> <i class="fa fa-bug" aria-hidden="true"></i> <em>Enhancing text-to-textured 3D mesh generation with training-free adaptation for textual-visual consistency using spatial constraints and quality assurance: a case study on Text2Room</em>. 2024.</li>
