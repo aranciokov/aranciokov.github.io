@@ -10,8 +10,8 @@ E-mail: falcon.alex 'at' spes.uniud.it / [Google Scholar](https://scholar.google
 
 <h3><span class="fa-solid fa-bullhorn fa-bounce"></span> News <span class="fa-solid fa-bullhorn fa-bounce"></span></h3>
 <ul>
-  <li>I was invited to hold a seminar for BSc students on AI for Agriculture at the Dept of Agricultural, Food, Environmental and Animal Sciences at Univ. Udine!</li>
-  <li>Two papers just accepted at <b>ACM TOMM</b> and <b>Smart Agri Tech</b>!!! Both papers started from MSc thesis where I co-supervised. Great job Lorenzo and Mattia! <a href="https://www.sciencedirect.com/science/article/pii/S2772375526010002">[pdf SAT]</a> <a href="">[pdf TOMM - soon]</a></li>
+  <li>I was invited to hold a seminar for BSc students on AI for Agriculture at the Dept of Agricultural, Food, Environmental and Animal Sciences at Univ. Udine! <a href="https://di4a.uniud.it/it/manual-links/highlights-banners/documenti/innovare-in-agricoltura">[link with info in Italian]</a> <a href="https://www.youtube.com/watch?v=szdKp6lQEKg&list=PLdeUJxaVJ-Xg&index=4">[recording in Italian]</a></li>
+  <li>Two papers just accepted at <b>ACM TOMM</b> and <b>Smart Agri Tech</b>!!! Both papers started from MSc theses where I co-supervised. Great job Lorenzo and Mattia! <a href="https://www.sciencedirect.com/science/article/pii/S2772375526010002">[pdf SAT]</a> <a href="">[pdf TOMM - soon]</a></li>
   <li>I'm spending a month at <b>MIT</b> at the <a href="https://beerylab.csail.mit.edu/">BeeryLab</a> for a research visit! <a href="https://beerylab.csail.mit.edu/images/gallerypic/group.jpg">[click for a lovely group pic]</a></li>
   <li>Paper accepted at <b>CV4E Workshop (ECCV)</b>! <a href="https://openreview.net/forum?id=iMFCtuplMt">[pdf]</a> <a href="https://github.com/beatrice-portelli/CO-BASS">[code, data]</a></li>
   <li>We will be organizing the 5th edition of CV4Metaverse (now called <b>MUSTCV</b>) at <b>ECCV 2026</b>! <a href="https://sites.google.com/view/mustcv-2026/">[link]</a></li>
